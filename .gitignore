@@ -1,0 +1,40 @@
+# --- Python & Environment ---
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+.env
+.pytest_cache/
+
+# --- Large Financial Datasets (StatArb / Mean Reversion) ---
+# We exclude raw data to keep the repo lightweight
+data/
+#*.csv
+*.parquet
+*.h5
+*.feather
+
+# --- Strategy Reports & Visualizations ---
+# These are generated per-run and shouldn't be versioned
+results/
+reports/
+*.png
+*.jpg
+*.pdf
+*.html
+#Nifty500_StatArb_Master_Report.csv
+Nifty500_10Yr_Historical.csv
+Nifty500_with_Sectors.csv
+
+# --- Jupyter Notebooks ---
+.ipynb_checkpoints
+# Uncomment the line below if you only want to track .py files, not notebooks
+# *.ipynb
+
+# --- IDE & System Specific ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
